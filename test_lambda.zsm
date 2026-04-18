@@ -1,0 +1,12 @@
+global entry
+entry:
+li r4, 0
+li r5, 41
+call __fn_inc
+hlt
+__fn_inc:
+add r11, r5, r0
+li r12, 1
+add r11, r11, r12
+add r3, r11, r0
+ret

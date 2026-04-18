@@ -1,0 +1,13 @@
+global entry
+y: dw 2
+entry:
+li r4, 0
+li r5, 40
+call __fn_addY
+hlt
+__fn_addY:
+add r11, r5, r0
+ld r12, [y]
+add r11, r11, r12
+add r3, r11, r0
+ret

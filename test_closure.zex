@@ -1,0 +1,3 @@
+(define y 2)
+(define (addY x) (+ x y))
+(addY 40)
